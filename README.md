@@ -10,9 +10,8 @@
 <!--
 **khuyentran1401/khuyentran1401** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
-- 🌍 I’ve shared 800+ daily Python tips on [CodeCut](https://codecut.ai/?utm_source=github&utm_medium=github_profile&utm_campaign=aboutme).  
+- 📬 [Subscribe to CodeCut](https://newsletter.codecut.ai/subscribe?utm_source=github&utm_medium=github_profile&utm_campaign=newsletter) for practical AI and Python tips
 - 📖 Author of [Production-Ready Data Science: From Prototyping to Production with Python](https://codecut.ai/production-ready-data-science/?utm_source=github&utm_medium=github_profile&utm_campaign=aboutme).
-- 📬 Get open source tools for data and AI in your inbox twice a week: [subscribe to the CodeCut newsletter](https://newsletter.codecut.ai/subscribe?utm_source=github&utm_medium=github_profile&utm_campaign=newsletter).  
 - Connect with me on:
   - [LinkedIn](https://www.linkedin.com/in/khuyen-tran-1401/)
   - [Twitter](https://twitter.com/KhuyenTran16) 

@@ -3,7 +3,7 @@
 [1.2]: http://i.imgur.com/wWzX9uB.png (twitter icon without padding)
 [1]: [Twitter](https://twitter.com/KhuyenTran16)
 
-[<img src="codecut.jpg">](https://codecut.ai/?utm_source=github&utm_medium=github_profile&utm_campaign=github_banner)
+[<img src="codecut.jpg">](https://newsletter.codecut.ai/subscribe?utm_source=github&utm_medium=github_profile&utm_campaign=github_banner)
 
 ### Hi there. I'm Khuyen 👋
 
